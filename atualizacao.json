@@ -1,0 +1,11 @@
+{
+  "versao": "0.2.42",
+  "publicadaEm": "2026-12-18",
+  "novidades": [
+    "Ao finalizar uma OS sem técnico informado, o sistema avisa: dá para escolher o técnico ali mesmo ou seguir sem",
+    "Licença liberada: o sistema não pede código de renovação e não bloqueia"
+  ],
+  "pacote": "MinhaOficina-0.2.42.exe",
+  "sha256": "5a3795097c00308a8493661126ed339458e59dbc40a2fcb1798a9a37006f061b",
+  "assinatura": "9zpYUE2UYMBMNty4TeYVHPhJFGsPHjpJB4J4myWuTh9KJeWA1BtGbvdJGqrgv0Wv7IYwXpI9mQH2oLeLMgawCQ=="
+}
